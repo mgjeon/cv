@@ -208,6 +208,22 @@ cv:
         date: "2023-09"
         journal: "Journal of Astronomical Telescopes, Instruments, and Systems"
     presentations:
+      - title: "Can AI-based Magnetograms from EUV Images Accurately Reproduce Anti-Hale Active Regions?"
+        authors: ["#underline[Mingyu Jeon]", "Hyun-Jin Jeong", "Youngjae Kim", "Daeil Kim", "Yong-Jae Moon"]
+        date: "2026-11"
+        journal: "European Space Weather Week 2026, Poster"
+      - title: "Deriving an Interpretable CME Travel Time Formula by Symbolic Regression"
+        authors: ["Changeon Park", "Youngjae Kim", "#underline[Mingyu Jeon]", "Yong-Jae Moon"]
+        date: "2026-11"
+        journal: "European Space Weather Week 2026, Poster"
+      - title: "Interpretable Data-Driven Model Reveals Current Helicity Evolution as Key to Solar Flare Forecasting"
+        authors: ["Youngjae Kim", "Yong-Jae Moon", "Hyun-Jin Jeong", "G. S. Choe", "Jihyeon Son", "#underline[Mingyu Jeon]"]
+        date: "2026-11"
+        journal: "European Space Weather Week 2026, Poster"
+      - title: "AI-Based Denoising of SDO/AIA Images and Its Application to Decaying Kink Oscillations"
+        authors: ["Daeil Kim", "Yong-Jae Moon", "Seungheon Shin", "Yeoungjae Kim", "#underline[Mingyu Jeon]", "Junmu Youn", "Seungwoo Ahn"]
+        date: "2026-11"
+        journal: "European Space Weather Week 2026, Poster"
       - title: "Can AI-generated Solar Farside Magnetograms Successfully Reproduce Anti-Hale Active Regions?"
         authors: ["#underline[Mingyu Jeon]", "Hyun-Jin Jeong", "Youngjae Kim", "Daeil Kim", "Yong-Jae Moon"]
         date: "2026-10"
@@ -326,6 +342,14 @@ cv:
         authors: ["#underline[Mingyu Jeon]", "Hyun-Jin Jeong", "Yong-Jae Moon", "Jihye Kang", "Kanya Kusano"]
         date: "2025-09"
         journal: "3rd Machine Learning in Heliophysics 2025, Oral"
+      - title: "Auroral Recognition from All-Sky Image Data using a Deep Learning Technique"
+        authors: ["Yujin Cho", "Geonhwa Jee", "#underline[Mingyu Jeon]", "Young-Bae Ham", "Hyuck-Jin Kwon", "Ji Eun Kim", "Changsup Lee", "Ji-Hye Baek", "Jeong-Han Kim", "Ji-Hee Lee", "Eunsol Kim", "Jong-Woo Kwon"]
+        date: "2025-06"
+        journal: "Joint CEDAR-GEM Workshop 2025, Poster"
+      - title: "Prediction of Solar Surface Magnetic Fields Using an AI-based Surface Flux Transport Model"
+        authors: ["Hyun-Jin Jeong", "#underline[Mingyu Jeon]", "Daeil Kim", "Youngjae Kim", "Ji-Hye Baek", "Yong-Jae Moon", "Seonghwan Choi"]
+        date: "2025-05"
+        journal: "European Geosciences Union General Assembly 2025, Oral"
       - title: "Towards Improving DEM Determination from AI-Generated EUV Images of
           Solar Orbiter"
         authors: [ "#underline[Mingyu Jeon]", "Junmu Youn", "Yong-Jae Moon" ]
@@ -418,6 +442,10 @@ cv:
           ]
         date: "2023-10"
         journal: "Korean Space Science Society Fall Conference 2023, Oral"
+      - title: "Statistical Relationship Between Solar Magnetic Free Energy and Major Solar Flares"
+        authors: ["Kojiakbar Karimov", "Jihye Kang", "Yong-Jae Moon", "Harim Lee", "Hyun-Jin Jeong", "#underline[Mingyu Jeon]", "Jihyeon Son", "Kanya Kusano"]
+        date: "2023-08"
+        journal: "54th Meeting of the Solar Physics Division of the American Astronomical Society, Poster"
       - title: "Are Physics-Math-Based Iteration Methods and Physics-Informed Neural
           Network Methods in Static Magnetic Field Calculation More Different or
           More Similar?"
