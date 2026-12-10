@@ -6,8 +6,10 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 
-# RenderCV generated output
-rendercv_output/
+# RenderCV output and local evidence
+.rendercv/
+sources/
+Mingyu_Jeon_CV.pdf
 
 # Local configuration and logs
 .env

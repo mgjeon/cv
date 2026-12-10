@@ -6,16 +6,23 @@
 
 ## 구조
 
-- `mingyujeon_cv.yaml`: 유일한 원본. 섹션은 `personal_details`, `education`, `awards`, `publications`, `presentations`이고, 끝의 `design`에 테마와 템플릿이 있다.
-- `rendercv_output/`: 생성물. Git에서 제외되며 직접 고치지 않는다.
-- `tmp/`: 학회 프로그램·메일 캡처 같은 로컬 확인 자료(`.git/info/exclude`로 무시됨). 항목 근거로 참고할 수 있다.
+사용자가 보는 파일은 원본 YAML과 결과 PDF 둘뿐이다. 근거 자료는 `sources/`에만 두고, 폴더 맨 위에 다른 생성물이나 작업 파일을 남기지 않는다. 어디를 봐야 할지 헷갈리기 때문이다.
+
+- `mingyujeon_cv.yaml`: 유일한 원본. 섹션은 `personal_details`, `education`, `awards`, `publications`, `presentations`이다. 끝의 `design`에는 테마와 템플릿이, `settings.render_command`에는 출력 위치가 있다.
+- `Mingyu_Jeon_CV.pdf`: 렌더링 결과. Git에서 제외되며 직접 고치지 않는다.
+- `.rendercv/`: PDF를 만드는 데 필요한 중간 Typst 파일. Git에서 제외된다.
+- `pyproject.toml`, `uv.lock`, `.python-version`: `uv run`이 RenderCV 버전을 고정하는 데 쓴다.
+- `sources/`: CV 항목의 근거 자료. Git에서 제외되어 이 PC에만 있다(GitHub에 올리지 않는다). `presentation_search.md`·`international_presentation_search.md`는 2026-09 발표 검색 결과와 CV 반영 여부, `abstracts/`는 학회 초록집·프로그램(ESWW 2025, ISWI 2026, ML-Helio 2025, KAS 2026 가을), `mail_review/`는 메일 캡처다. 새 항목을 확인할 때 내려받은 초록집 등도 여기에 학회·연도가 드러나는 이름으로 둔다.
+
 ## 렌더링
 
 ```powershell
 $env:PYTHONUTF8 = '1'; uv run rendercv render mingyujeon_cv.yaml
 ```
 
-결과는 `rendercv_output/Mingyu_Jeon_CV.pdf`. 경로 오류가 나면 `README.md`의 `uv sync --locked --reinstall`을 따른다.
+결과는 `Mingyu_Jeon_CV.pdf`. Markdown·HTML·PNG는 YAML 설정에서 끄고 있다. `PYTHONUTF8`이 없으면 Windows CP949 환경에서 완료 표시를 출력하다가 `UnicodeEncodeError`가 난다.
+
+폴더를 옮긴 뒤 `uv trampoline failed to canonicalize script path`가 나면 가상환경에 옛 Python 경로가 남은 것이다. `uv sync --locked --reinstall` 후 다시 렌더링한다. 일반 `uv sync --locked`로는 실행 파일이 다시 만들어지지 않는다.
 
 ## 항목을 추가·수정할 때
 

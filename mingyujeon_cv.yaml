@@ -514,3 +514,10 @@ design:
         **NAME:** SUMMARY
         NOTE
       date_and_location_column: "DATE"
+settings:
+  render_command:
+    pdf_path: Mingyu_Jeon_CV.pdf
+    typst_path: .rendercv/Mingyu_Jeon_CV.typ
+    dont_generate_markdown: true
+    dont_generate_html: true
+    dont_generate_png: true
