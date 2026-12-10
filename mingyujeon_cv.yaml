@@ -49,7 +49,7 @@ cv:
           - Daeil Kim
           - Junmu Youn
           - Yong-Jae Moon
-        journal: The Astrophysical Journal Supplement Series
+        journal: "The Astrophysical Journal Supplement Series"
         date: "2026-10"
         doi: 10.3847/1538-4365/aea40d
       - title: A Data-driven Empirical Formula for Solar Wind Speed Prediction Using Symbolic Regression
@@ -61,8 +61,8 @@ cv:
           - Daeil Kim
           - Junmu Youn
           - Yong-Jae Moon
-        journal: The Astrophysical Journal Supplement Series
-        date: 2026-09
+        journal: "The Astrophysical Journal Supplement Series"
+        date: "2026-09"
         doi: 10.3847/1538-4365/ae985f
       - title: Interpretable Data-driven Model Reveals Current Helicity Evolution as Key
           to Solar Flare Forecasting
@@ -73,8 +73,8 @@ cv:
           - G. S. Choe
           - Jihyeon Son
           - "#underline[Mingyu Jeon]"
-        journal: The Astrophysical Journal Letters
-        date: 2026-06
+        journal: "The Astrophysical Journal Letters"
+        date: "2026-06"
         doi: 10.3847/2041-8213/ae6cf8
       - title: "Artificial-intelligence-based Reconstruction of Solar Farside Vector
           Magnetograms from Multispacecraft Extreme-ultraviolet Data"
@@ -273,7 +273,7 @@ cv:
           - Youngjae Kim
           - Yong-Jae Moon
         journal: "Korea Astronomy and Space Science Institute Solar and Space Weather Workshop 2026, Poster"
-        date: 2026-07
+        date: "2026-07"
       - title: Real-Time Extrapolation of Solar Force-Free Fields Using a Physics-Informed Neural Operator
         authors: ["#underline[Mingyu Jeon]", "Hyun-Jin Jeong", "Yong-Jae Moon", "Jihye Kang", "Kanya Kusano"]
         date: "2026-04"
@@ -445,7 +445,7 @@ cv:
       - title: "Statistical Relationship Between Solar Magnetic Free Energy and Major Solar Flares"
         authors: ["Kojiakbar Karimov", "Jihye Kang", "Yong-Jae Moon", "Harim Lee", "Hyun-Jin Jeong", "#underline[Mingyu Jeon]", "Jihyeon Son", "Kanya Kusano"]
         date: "2023-08"
-        journal: "54th Meeting of the Solar Physics Division of the American Astronomical Society, Poster"
+        journal: "54th Meeting of the Solar Physics Division of the American Astronomical Society 2023, Poster"
       - title: "Are Physics-Math-Based Iteration Methods and Physics-Informed Neural
           Network Methods in Static Magnetic Field Calculation More Different or
           More Similar?"
