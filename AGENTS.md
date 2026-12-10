@@ -9,8 +9,6 @@
 - `mingyujeon_cv.yaml`: 유일한 원본. 섹션은 `personal_details`, `education`, `awards`, `publications`, `presentations`이고, 끝의 `design`에 테마와 템플릿이 있다.
 - `rendercv_output/`: 생성물. Git에서 제외되며 직접 고치지 않는다.
 - `tmp/`: 학회 프로그램·메일 캡처 같은 로컬 확인 자료(`.git/info/exclude`로 무시됨). 항목 근거로 참고할 수 있다.
-- `analysis_output/`, `gong_bq4_30d_gifs/`: CV와 무관한 다른 작업의 로컬 파일(무시됨). CV 근거가 아니므로 쓰지 않는다.
-
 ## 렌더링
 
 ```powershell
