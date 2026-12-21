@@ -10,7 +10,7 @@
 
 - `mingyujeon_cv.yaml`: 제출용 PDF의 유일한 원본. 섹션은 `personal_details`, `education`, `awards`, `publications`, `presentations`이다. 끝의 `design`에는 테마와 템플릿이, `settings.render_command`에는 출력 위치가 있다.
 - `supplementary.yaml`: 웹 전용 학력 상세, 실무, 교육·멘토링, 연수, 학술 활동, 행사 참가, 봉사, 수상·장학 및 기타 활동 기록. 공개할 정보만 넣는다.
-- `tools/render_supplementary.py`: 웹 전용 YAML을 Google Sites에 삽입할 HTML로 변환한다.
+- `tools/render_supplementary.py`: 웹 전용 YAML을 Google Sites 본문에 복사할 서식 있는 HTML로 변환한다.
 - `Mingyu_Jeon_CV.pdf`: 렌더링 결과. Git에서 제외되며 직접 고치지 않는다.
 - `.rendercv/`: PDF를 만드는 데 필요한 중간 Typst 파일과 웹용 HTML. Git에서 제외된다.
 - `pyproject.toml`, `uv.lock`, `.python-version`: `uv run`이 RenderCV 버전을 고정하는 데 쓴다.
@@ -35,9 +35,9 @@ $env:PYTHONUTF8 = '1'; uv run --locked python tools/render_supplementary.py
 ```
 
 - `supplementary.yaml`의 각 항목은 `date`, `name`과 선택적 `detail`, `url`로 구성한다. 날짜는 `YYYY.MM`, `YYYY.MM.DD–DD`, `YYYY.MM–YYYY.MM`, `YYYY.MM–Present` 등으로 적는다. 수업조교는 학기로 표시한다.
-- 진행 중인 활동을 먼저 두고 종료일 최신순으로 정리한다. `group_by_year: true`인 섹션에서는 최근 두 연도를 펼치고 이전 연도는 접는다. 학회 참가 여부는 공동저자 명단만으로 추정하지 않는다. 여러 역할이 겹치는 행사는 같은 기록을 중복 기재하지 않는다.
+- 진행 중인 활동을 먼저 두고 종료일 최신순으로 정리한다. 전 연도 항목을 접지 않고 표시한다. 보충 기록의 글자는 검은색으로 통일하고 제목과 항목명만 굵게 쓴다. 가운뎃점으로 구분하지 않는다. 학회 참가 여부는 공동저자 명단만으로 추정하지 않는다. 여러 역할이 겹치는 행사는 같은 기록을 중복 기재하지 않는다.
 - 기존 [웹 CV](https://www.mgjeon.com/cv)의 개편 전 원본은 로컬 `sources/mgjeon_cv_2026-12-21_before.html`에 보관한다. 행사별 고정 주소를 우선하며, 확인되지 않은 링크는 생략한다.
-- `.rendercv/supplementary.html`에서 항목과 링크를 확인한다. 웹에 반영할 때는 기존 Google Sites CV 페이지에서 PDF 아래 보충 영역만 수정한다. HTML을 삽입할 때는 ‘삽입 → 삽입(Embed) → 코드 삽입’을 사용한다. 게시 전에 다른 페이지의 미게시 변경이 없는지 확인하고, 게시 후 공개 페이지에서 PDF와 보충 영역을 모두 확인한다.
+- `.rendercv/supplementary.html`에서 항목과 링크를 확인한다. 웹에 반영할 때는 기존 Google Sites CV 페이지에서 PDF 아래 보충 영역만 수정한다. 페이지 자체 스크롤로 읽을 수 있도록 Chrome에서 렌더링된 HTML 본문 전체를 복사한 뒤 Google Sites 기본 텍스트 상자에 서식을 유지해 붙여넣는다. 별도 스크롤이 생기는 코드 삽입은 사용하지 않는다. 게시 전에 다른 페이지의 미게시 변경이 없는지 확인하고, 게시 후 공개 페이지에서 PDF와 보충 영역을 모두 확인한다.
 
 ## PDF 항목을 추가·수정할 때
 
