@@ -1,12 +1,6 @@
 # mgjeon.com/cv의 PDF 아래에 표시할 보충 기록. 날짜는 행사 기간 또는 학기 기준.
-title: Additional Activities & Experiences
-contact:
-  name: Mingyu Jeon (전민규)
-  affiliation: School of Space Research, Kyung Hee University
-  email: mgjeon@khu.ac.kr
-
 sections:
-  - title: Additional Academic Information
+  - title: Education
     entries:
       - date: "2025.03–Present"
         name: PhD student in Solar Physics
