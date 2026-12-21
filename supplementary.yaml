@@ -1,0 +1,213 @@
+# mgjeon.com/cv의 PDF 아래에 표시할 보충 기록. 날짜는 행사 기간 또는 학기 기준.
+title: Additional Activities & Experiences
+intro: This page supplements my academic CV with teaching, training, research activities, and service.
+contact:
+  name: Mingyu Jeon (전민규)
+  affiliation: School of Space Research, Kyung Hee University
+  email: mgjeon@khu.ac.kr
+
+sections:
+  - title: Additional Academic Information
+    entries:
+      - date: "2025.03–Present"
+        name: PhD student in Solar Physics
+        detail: School of Space Research · 경희대학교 우주탐사학과
+      - date: "2023.09–2025.02"
+        name: MS in Solar Physics
+        detail: School of Space Research · 경희대학교 우주탐사학과 · GPA 4.3/4.3
+      - date: "2018.03–2023.08"
+        name: BS in Astronomy and Space Science
+        detail: Department of Astronomy and Space Science · 경희대학교 우주과학과 · GPA 4.188/4.3
+
+  - title: Professional Experience
+    entries:
+      - date: "2023.04–06"
+        name: Software Engineer Intern, Wyslab
+        detail: Project for the Korea Astronomy and Space Science Institute (KASI) · 위즈랩 개발자 인턴
+
+  - title: Teaching & Mentoring
+    entries:
+      - date: Spring 2025
+        name: Teaching Assistant, Space Exploration AI Project 1
+        detail: Department of Astronomy and Space Science, Kyung Hee University · 우주탐사 인공지능 프로젝트 1
+      - date: Fall 2024
+        name: Teaching Assistant, Introduction to Astronomy & Lab 2
+        detail: Department of Astronomy and Space Science, Kyung Hee University · 천문학 개론 및 실습 2
+      - date: "2023.01–03"
+        name: Assistant Instructor, Kyung Hee Astronomical Observatory
+        detail: Part-time · 경희대학교 천문대 보조 선생님
+      - date: "2023.01.09–15"
+        name: Mentor, Korea Astronomy Olympiad Winter School
+        detail: 한국천문올림피아드 겨울학교 천올멘토
+        url: http://www.kasolym.org/EZ/rb/view.asp?seq=32&page=1&BoardModule=Board&tbcode=board06
+
+  - title: Schools & Training
+    group_by_year: true
+    entries:
+      - date: "2026.07.20–29"
+        name: NASA Heliophysics Summer School
+        detail: Data-Driven Heliophysics · July 20 anniversary event, July 21–29 school
+        url: https://heliophysics.ucar.edu/summer-school/2026-schedule
+      - date: "2026.06.22–26"
+        name: 17th KIAS CAC Summer School on Artificial Intelligence & Parallel Computing
+        url: https://cac.kias.re.kr/2026
+      - date: "2026.05.12–15"
+        name: 2nd Plasma Astrophysics School and Workshop (PASW26)
+        url: https://www.kas.org/html/sub4_01_view.html?gubun=3&idx=107
+      - date: "2025.10.23–26"
+        name: Space Weather Training Course
+        detail: Pre-ESWW course in Kiruna, Sweden
+        url: https://events.spacepole.be/event/243/
+      - date: "2025.08.18–22"
+        name: AstroAI Asian Network Summer School
+        url: https://cd3.ipmu.jp/a3n_Aug2025
+      - date: "2025.02.03–04"
+        name: HYU Diffusion Model Boot Camp
+        detail: 한양대 겨울 인공지능부트캠프
+      - date: "2025.01.12–15"
+        name: KASI Solar and Space Weather Winter School & Workshop
+        detail: 태양우주환경분과 겨울학교 및 워크숍
+        url: https://sse.kasi.re.kr/workshop/past/2025년%20태양우주환경분과%20겨울학교%20및%20워크숍/info
+      - date: "2024.09.02–06"
+        name: AstroAI Asian Network Summer School
+        url: https://cd3.ipmu.jp/a3n_Sep2024
+      - date: "2023.07.24–28"
+        name: Numerical Relativity and Gravitational Waves Summer School
+        detail: 수치상대론 및 중력파 여름학교
+        url: https://school.gw.nr.re.kr/2023/summer/
+      - date: "2022.07.11–15"
+        name: KIAS Galaxies and Cosmology Summer School
+        detail: KIAS 여름학교 외부은하와 우주론
+      - date: "2022.01.17–21"
+        name: Numerical Relativity and Gravitational Waves Winter School
+        detail: 수치상대론 및 중력파 겨울학교
+        url: https://school.gw.nr.re.kr/2022/winter/
+      - date: "2021.08.16–20"
+        name: Numerical Relativity and Gravitational Waves Summer School
+        detail: 수치상대론 및 중력파 여름학교
+        url: https://school.gw.nr.re.kr/2021/summer
+      - date: "2019.01.25–29"
+        name: SOAO Long-slit Spectroscopy Winter School
+        detail: 소백산천문대 겨울학교
+        url: https://www.kasi.re.kr/kor/publication/post/notice/10794
+
+  - title: Academic Activities
+    group_by_year: true
+    entries:
+      - date: "2023.09–Present"
+        name: Solar Physics Journal Club
+        url: https://solarphysics.github.io/
+      - date: "2024.05–2026.01"
+        name: Scientific Computing & Artificial Intelligence Study Group
+        detail: SciML 스터디
+      - date: "2025.08.28–29"
+        name: SpaceAI Intensive Collaboration Camp
+        detail: SpaceAI 집중협업캠프
+      - date: "2025.01.22–02.06"
+        name: General Student Council Academic Enrichment Study Group on the Sun
+        detail: 일반대학원 학술 심화 스터디 (태양)
+      - date: "2024.08.26–27"
+        name: SpaceAI Intensive Collaboration Camp
+        detail: SpaceAI 집중협업캠프
+      - date: "2024.07.01"
+        name: SpaceAI Kick-off Meeting
+        detail: SpaceAI 킥오프 미팅
+      - date: "2024.01–02"
+        name: SSWLAB Statistics Study Group
+        detail: SSWLAB 통계스터디
+      - date: "2023.08.30"
+        name: SpaceAI Intensive Collaboration Camp
+        detail: SpaceAI 집중협업캠프
+      - date: "2023.07–08"
+        name: SSWLAB AI Study Group
+        detail: SSWLAB 인공지능스터디
+      - date: "2023.07.05"
+        name: SpaceAI Kick-off Meeting
+        detail: SpaceAI 킥오프 미팅
+
+  - title: Conferences & Workshops Attended
+    group_by_year: true
+    entries:
+      - date: "2026.11.21"
+        name: PyTorch Day Korea
+        url: https://pytorchday.kr/
+      - date: "2026.11.02–06"
+        name: European Space Weather Week (ESWW 2026)
+        url: https://esww.aeronomie.be/
+      - date: "2026.07.09–10"
+        name: KASI Solar and Space Weather Workshop
+        detail: 태양우주환경분과 워크숍
+        url: https://sse.kasi.re.kr/workshop/past/2026년%20태양우주환경분과%20워크숍/info
+      - date: "2025.10.27–31"
+        name: European Space Weather Week (ESWW 2025)
+        url: https://events.spacepole.be/event/222/
+      - date: "2025.09.22–26"
+        name: 3rd Machine Learning in Heliophysics Conference (ML-Helio)
+        url: https://ml-helio.github.io/
+      - date: "2025.07.07–08"
+        name: 6th Annual Meeting of the Korea Geoscience Union
+        detail: 제6회 한국지구과학연합회(KGU) 연례학술대회
+        url: https://ksss.or.kr/conference/2025sconf/notice/article/758
+      - date: "2025.07.01–02"
+        name: Young Scientists’ Meeting for the L4 Mission
+        detail: 태양권 탐사선(L4) 개발 소개 및 논의를 위한 젊은 과학자 모임
+      - date: "2025.02.20"
+        name: Space Forum Planning Discussion Session
+        detail: 우주포럼 기획 토론회
+        url: https://www.kas.org/notice/view.php?idx=9682
+      - date: "2025.02.18"
+        name: SpaceAI Conference
+        detail: SpaceAI 컨퍼런스
+        url: https://www.kas.org/notice/view.php?idx=9681
+      - date: "2025.01.12"
+        name: 9th Young Scientists for the Sun & Space Weather Workshop
+        detail: 제9회 태양/우주환경을 연구하는 젊은 과학자 모임
+        url: https://site.sun2us.net/
+      - date: "2024.12.15–17"
+        name: KSSS–JPL–KASSTA Joint Workshop on Space Science & Technology
+        detail: 한·미 국제협력 워크숍
+      - date: "2024.02.07"
+        name: SpaceAI Conference
+        detail: SpaceAI 컨퍼런스
+      - date: "2024.01.18"
+        name: 10th K-SPACE Working Group Meeting
+        detail: 제10차 K-SPACE 워킹그룹 모임
+        url: https://kspace.khu.ac.kr/k-space-wg-모임/제-10차-k-space-wg
+      - date: "2023.02.21"
+        name: Korea Astronomy Machine Learning Winter Meeting
+        url: https://sites.google.com/view/winterkaml2023/program
+      - date: "2021.08.19–20"
+        name: Instrumentation for Astronomy and Space Science Workshop
+        detail: IASS 천문우주 관측기기 워크숍
+        url: https://www.iass-workshop.org/board/view?b_name=bo_history&bo_id=12&per_page=
+
+  - title: Academic Service & Outreach
+    entries:
+      - date: "2022.08.02–11"
+        name: Staff, IAU General Assembly 2022
+        detail: IAUGA 2022 운영요원
+        url: https://www.iauga2022.org/
+
+  - title: Awards & Scholarships
+    entries:
+      - date: "2026.06"
+        name: 1st Prize, Space Project · 17th KIAS CAC Summer School
+        detail: "우주 프로젝트상 1등 · 4인 팀 · Solar Wind Speed Forecasting: Data-Driven & Physics-Informed Machine Learning"
+        url: https://cac.kias.re.kr/2026
+      - date: "2024.09"
+        name: Mars Prize, SpaceAI Program Chair’s Award · 1st KASI–KAIST AI Competition in Astronomy & Space Science
+        detail: 제1회 한국천문연구원·카이스트 천문우주 AI 경진대회 · 화성상 (SpaceAI 프로그램 위원장상) · 3인 팀
+        url: https://www.kasi.re.kr/kor/publication/post/newsMaterial/30238?cPage=11
+      - date: "2023–2026"
+        name: Kyung Hee Undergraduate Honors Graduates Scholarship
+        detail: 경희학부우수졸업생장학 · Graduate study · Fall 2023 and both semesters of 2024, 2025 and 2026
+      - date: "2019–2023"
+        name: Academic Excellence Scholarship
+        detail: 우수장학 · Undergraduate study · Spring and Fall 2019, Spring 2020, Fall 2022, Spring 2023
+
+  - title: Other Activities
+    entries:
+      - date: "2022.08.17"
+        name: KASI Undergraduate Field Trip
+        detail: 한국천문연구원 학부생 견학 프로그램
+        url: https://www.kasi.re.kr/kor/publication/post/notice/29178
